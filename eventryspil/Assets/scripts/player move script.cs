@@ -4,7 +4,7 @@ public class playermovescript : MonoBehaviour
 {
     [SerializeField] private float Speed = 9;
     public int PlayerHp = 1;
-    Rigidbody2D Rb;
+    Rigidbody2D Rb ;
 
     void Start()
     {
